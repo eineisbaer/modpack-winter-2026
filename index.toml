@@ -66,7 +66,7 @@ hash = "9168e98ef6f9cd59205a3ae7915cfa5cbfca5bc0d1dfd9839e25bb3eff96ac9d"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "6f924e0403f0c7912e9e8d8dc9a3dea45458df43a1782c46d669bdbc4ca6310a"
+hash = "d8a8dbb97102d08952a5742e3d94a1f654ac86857a6c51efe4f5cc560eec1e3f"
 
 [[files]]
 file = "config/easyanvils-server.toml"
