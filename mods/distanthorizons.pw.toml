@@ -1,6 +1,6 @@
 name = "Distant Horizons"
 filename = "DistantHorizons-3.4.0-26.3-fabric-neoforge.jar"
-side = "client"
+side = "both"
 
 [option]
 optional = true
