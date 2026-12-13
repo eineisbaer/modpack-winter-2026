@@ -1,0 +1,10 @@
+{
+  "enableSlabGeneration": true,
+  "enableVegetationOnSlabs": true,
+  "enableSnowOnSlabs": true,
+  "fluidsDestroyGeneration": false,
+  "enableCornerSlabs": false,
+  "slabRunLength": 2,
+  "enableAutomaticSlabMatching": false,
+  "slabAoStrength": 0.5
+}

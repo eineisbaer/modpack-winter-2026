@@ -1,0 +1,13 @@
+name = "Raid Restorer"
+filename = "raid-restore-1.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7YpmyzZr/versions/pgrYbk90/raid-restore-1.6.0.jar"
+hash-format = "sha512"
+hash = "9fbf2acbc6e13c4af4ae65694dd8a61e50dc4a4cb62f9a64c06fa88bfb9e0e5437657fb1f92c6dbaaeaf3e22ae98e43c8a2bae9b31136d663890a7a8fcea106a"
+
+[update]
+[update.modrinth]
+mod-id = "7YpmyzZr"
+version = "pgrYbk90"

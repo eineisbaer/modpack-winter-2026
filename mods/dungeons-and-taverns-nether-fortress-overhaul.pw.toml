@@ -1,0 +1,13 @@
+name = "Dungeons and Taverns Nether Fortress Overhaul"
+filename = "dungeons-and-taverns-nether-fortress-overhaul-3.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8Dbnvm77/versions/IxUX6U93/dungeons-and-taverns-nether-fortress-overhaul-3.2.1.jar"
+hash-format = "sha512"
+hash = "4781b5a1f4e28431f5796ae072223b1dd2f7db8978a161245524da8feea323223e02b96209d397245c75d89936ea4f7cc10c82b62cc01589b4143cba9c117295"
+
+[update]
+[update.modrinth]
+mod-id = "8Dbnvm77"
+version = "IxUX6U93"

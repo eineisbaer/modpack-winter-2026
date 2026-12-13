@@ -1,0 +1,13 @@
+name = "Throwing Disc Backport"
+filename = "Throwing-Disc-Backport-1.1.0.2-26.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lUJCpo1Z/versions/XCK43BhE/Throwing-Disc-Backport-1.1.0.2-26.3-fabric.jar"
+hash-format = "sha512"
+hash = "2b47302e9326f27fd93915ab2dff6cd962e9c0f397b5b1c90f28c686fbe2ed2b32f9730cdef6246acf906cf9749edfb1e28d6054b4ac5e2df518e6dd96785530"
+
+[update]
+[update.modrinth]
+mod-id = "lUJCpo1Z"
+version = "XCK43BhE"

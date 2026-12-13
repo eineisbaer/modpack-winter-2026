@@ -1,0 +1,13 @@
+name = "Dungeons and Taverns Swamp Hut Overhaul"
+filename = "dungeons-and-taverns-swamp-hut-overhaul-3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nWSeFpQt/versions/YqbzSXYi/dungeons-and-taverns-swamp-hut-overhaul-3.jar"
+hash-format = "sha512"
+hash = "29f3d95a3efc40d2e5f74534196faa7e254ea9a7ae5d7f0114a8e3d18416a13bb8e3bdd24787d81fd070f4d067900fb9e747d4e3d624d2cd07be27fad61e17e0"
+
+[update]
+[update.modrinth]
+mod-id = "nWSeFpQt"
+version = "YqbzSXYi"

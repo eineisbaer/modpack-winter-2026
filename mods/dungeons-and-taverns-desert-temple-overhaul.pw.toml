@@ -1,0 +1,13 @@
+name = "Dungeons and Taverns Desert Temple Overhaul"
+filename = "dungeons-and-taverns-desert-temple-overhaul-2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7JTDDmRT/versions/Pz42qz4P/dungeons-and-taverns-desert-temple-overhaul-2.2.jar"
+hash-format = "sha512"
+hash = "00273aa4c758ee25d40532cce082adae3de704ec7a48fe17cab1e30232b132b6c0b76b6cdbe77877e16a19903474e6887a67f7622caa91fd26044af09d39c082"
+
+[update]
+[update.modrinth]
+mod-id = "7JTDDmRT"
+version = "Pz42qz4P"

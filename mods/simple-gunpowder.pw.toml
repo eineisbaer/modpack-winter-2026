@@ -1,0 +1,13 @@
+name = "Simple Gunpowder"
+filename = "simplegunpowder-fabric-1.9.0+mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/skbWfdbK/versions/kP3LgZrO/simplegunpowder-fabric-1.9.0%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "d32d473fb951f0d6b10c83bbfb5b766b2758e2ba48c137728e79cc386657c113a555bf26de299074ebeb28a092d806272f27c98590cbd08e42ae5dfffb0ed3fd"
+
+[update]
+[update.modrinth]
+mod-id = "skbWfdbK"
+version = "kP3LgZrO"

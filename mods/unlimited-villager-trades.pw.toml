@@ -1,0 +1,13 @@
+name = "unlimited villager trades"
+filename = "unlimited-villager-trades-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7PRyCGkJ/versions/oZL0QewC/unlimited-villager-trades-26.3.jar"
+hash-format = "sha512"
+hash = "953386b41d9ffa6f6f3f8e5aaa901a0bf361559d04a4ca2d571992c0be7e75f377955d1c7ee2543bec0b7c3cdc716e6b3762d9d9c11ef10dc30501c815916e5e"
+
+[update]
+[update.modrinth]
+mod-id = "7PRyCGkJ"
+version = "oZL0QewC"

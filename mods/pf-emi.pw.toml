@@ -1,0 +1,13 @@
+name = "EMI - Port Forward"
+filename = "2.0.2+26.3+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TfSvU3a3/versions/GMv7pih4/2.0.2%2B26.3%2Bfabric.jar"
+hash-format = "sha512"
+hash = "7984f428798d7e3a389eefadb99acfdcb5b0e51662e6e1096708fbf7119f331d4e1c2b0ae97879c1b019291609534196e338929369a880d3419ba0c63d0ca0da"
+
+[update]
+[update.modrinth]
+mod-id = "TfSvU3a3"
+version = "GMv7pih4"

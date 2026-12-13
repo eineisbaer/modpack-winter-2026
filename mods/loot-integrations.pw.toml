@@ -1,0 +1,13 @@
+name = "Loot Integrations"
+filename = "lootintegrations-fabric-26.1-4.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8a85b571e4968edea4220646a6f1fdb509d39241"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9775195
+project-id = 580689

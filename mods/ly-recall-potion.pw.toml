@@ -1,0 +1,13 @@
+name = "Recall Potion"
+filename = "ly-recall-potion-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JkREXTEy/versions/AHnfAwG2/ly-recall-potion-1.0.1.jar"
+hash-format = "sha512"
+hash = "e6b6a284fe0498da80797c83b6e9b88f4d8fbd49c9d438afdd9add92cc9b2efc0f48726f9e601880c060b6ba58baf10cdad6bb9465215b1d3199551482c6758b"
+
+[update]
+[update.modrinth]
+mod-id = "JkREXTEy"
+version = "AHnfAwG2"

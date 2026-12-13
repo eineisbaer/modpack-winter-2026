@@ -1,0 +1,13 @@
+name = "Modpack Winter 2026"
+author = "lars"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "76e20d7ea3c2a2a39c3cb1770329927a68fd4e9f524f881bbd2a5f16edcb8ec6"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

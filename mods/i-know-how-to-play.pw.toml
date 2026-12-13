@@ -1,0 +1,13 @@
+name = "I Know How To Play!"
+filename = "i-know-how-to-play-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bzsen4li/versions/T9lc2fCD/i-know-how-to-play-2.1.0.jar"
+hash-format = "sha512"
+hash = "383184fae2ab6c946367e2cd509a35deae50c8faed8e47d3ad416fb3839d8e7f406c9d4b8f1f77e9a85babfdbde38537fb2c3e5f1beb2c31a30db2f711e6ffcd"
+
+[update]
+[update.modrinth]
+mod-id = "bzsen4li"
+version = "T9lc2fCD"

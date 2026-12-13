@@ -1,0 +1,13 @@
+name = "Crafting on a Stick"
+filename = "crafting_on_a_stick-fabric-26.3-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Tg5fXO1x/versions/s8hLiLT2/crafting_on_a_stick-fabric-26.3-1.0.jar"
+hash-format = "sha512"
+hash = "9bc85aef5f92f749eeaac0e62f2b9c4fd8ef17fbc21c5ef6906778b36b135ea8235d712fa30a56b1e4016085806fdbf80f21c06148f628a8a86f266b46821556"
+
+[update]
+[update.modrinth]
+mod-id = "Tg5fXO1x"
+version = "s8hLiLT2"

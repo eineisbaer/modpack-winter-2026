@@ -1,0 +1,13 @@
+name = "Punchy! x Tiny Takeover"
+filename = "punchy_puppies-2.0.5-fabric-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FDqBVN2B/versions/uLYXW3O0/punchy_puppies-2.0.5-fabric-26.3.jar"
+hash-format = "sha512"
+hash = "dbd02b4cf15c0dbcca0db3eed7e44689cfbd0529ee835254b7883959a1ed2e5a6982a0afda5b90c6771e5872c16331c1343c10d68af2d9239b75ac504081eaf4"
+
+[update]
+[update.modrinth]
+mod-id = "FDqBVN2B"
+version = "uLYXW3O0"

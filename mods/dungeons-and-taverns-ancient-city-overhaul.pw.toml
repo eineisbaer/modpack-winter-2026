@@ -1,0 +1,13 @@
+name = "Dungeons and Taverns Ancient City Overhaul"
+filename = "dungeons-and-taverns-ancient-city-overhaul-4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DNuNq5bb/versions/Zt3x0n1M/dungeons-and-taverns-ancient-city-overhaul-4.jar"
+hash-format = "sha512"
+hash = "4e533a905557c6eb3f7d106ee7e618c63ffdc06d219b593a953822db9345c92ea8d528f39d7c0d863807df7b7f770f6536a546da76b617d27914965804904e06"
+
+[update]
+[update.modrinth]
+mod-id = "DNuNq5bb"
+version = "Zt3x0n1M"

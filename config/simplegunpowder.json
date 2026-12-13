@@ -1,0 +1,10 @@
+{
+  "enableSmallCrafting": true,
+  "enableMediumCrafting": true,
+  "enableLargeCrafting": true,
+  "enableIndustrialCrafting": true,
+  "enableRefinedSulfurRecipe": true,
+  "enablePotentSulfurRecipe": true,
+  "enableNetherSmallRecipe": true,
+  "enableNetherMediumRecipe": true
+}

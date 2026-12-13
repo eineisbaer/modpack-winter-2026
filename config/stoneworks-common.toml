@@ -1,0 +1,4 @@
+#Add vanilla stone block variants to the creative tab for this mod.
+#Default Value: true
+#Requires Restart: World
+vanilla_variants_in_creative_tab = true

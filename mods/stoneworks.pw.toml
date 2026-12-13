@@ -1,0 +1,13 @@
+name = "Stoneworks"
+filename = "stoneworks-v26.3.4-mc26.3.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FzyTKtVF/versions/WC5MX8kL/stoneworks-v26.3.4-mc26.3.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "cd0e77216a7f83d7c009e7da79f35b66d03f6c9b2a4f790667ec2b3fde83c40ed553ccc62a45a443494033619d9963a9ee2d43797718827ba6076e63b9514396"
+
+[update]
+[update.modrinth]
+mod-id = "FzyTKtVF"
+version = "WC5MX8kL"

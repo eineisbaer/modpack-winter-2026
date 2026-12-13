@@ -1,0 +1,7 @@
+{
+  "smoothingAmount": 0.7,
+  "stepDownSmoothingAmount": 0.7,
+  "smoothingType": "EXPONENTIAL",
+  "smoothThirdPerson": true,
+  "smoothStepDown": true
+}

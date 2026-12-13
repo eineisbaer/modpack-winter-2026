@@ -1,0 +1,13 @@
+name = "Ice Caves Backport"
+filename = "ice_caves_backport-fabric-0.1.11+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8laIEMSc/versions/1qxHXCt9/ice_caves_backport-fabric-0.1.11%2B26.3.jar"
+hash-format = "sha512"
+hash = "be959eec7992fed8c27709462d68fc5ebb1a437539bc2018f4c99b0f6d8e4a7494f0d76595c2892ce5e68304f4aaf482e07e8f49ae41445708e3a7e89cc8d20d"
+
+[update]
+[update.modrinth]
+mod-id = "8laIEMSc"
+version = "1qxHXCt9"
