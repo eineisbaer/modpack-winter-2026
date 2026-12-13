@@ -1,1 +1,2 @@
 renderDistance:8
+preferredGraphicsBackend:"vulkan"
