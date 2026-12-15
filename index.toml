@@ -294,7 +294,7 @@ hash = "d349670fb4942fbf38c9b4928413e7d84c3f3d10c5c8b774d545a9bdbf58f004"
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_client.json"
-hash = "8e5e9c6aedc358387a6cdb9652f2e7f7b0aa3a2137f98be488571e1ef374bb3c"
+hash = "f1ee53f6d09745cfb10a2899f20bb42ba0b6252a9cde4140fc7190ee19fb8fb7"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
