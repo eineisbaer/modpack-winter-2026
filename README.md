@@ -6,7 +6,7 @@ Minecraft 26.3, Fabric 0.20.1. Dieses Repo ist die Quelle für Server und Client
 - `mods/*.jar`: Jars ohne Download-Quelle (gepatchtes Geophilic und Dungeons and Taverns).
 - `config/`: Configs, die auf Server und Client gleich sein müssen.
 
-Nicht im Repo, weil je Rechner verschieden: `DistantHorizons.toml`, `c2me.toml`, `jade/sort-order.json`, `resourceful-config-web.json`, `seedgen.json`, `sereneseasons/seasons.toml`, `spark/`, `xaero/`.
+Nicht im Repo, weil je Rechner verschieden: `DistantHorizons.toml`, `c2me.toml`, `jade/sort-order.json`, `resourceful-config-web.json`, `seedgen.json`, `sereneseasons/seasons.toml`, `spark/`, `xaero/` (Ausnahme: `xaero/minimap/default_radar_categories_client.json`, siehe unten).
 
 ## Ablauf
 
